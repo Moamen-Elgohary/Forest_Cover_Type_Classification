@@ -140,7 +140,7 @@ kagglehub
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Moamen-Elgohary/Forest_Cover_Type_Classification
+   git clone https://github.com/Moamen-Elgohary/Forest-Cover-Type-Classification
    ```
 
 2. Install the required dependencies:
